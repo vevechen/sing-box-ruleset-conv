@@ -1,5 +1,5 @@
-2026-12-08 01:40:25,826 - INFO - category-media@!cn 规则整理完成:
-2026-12-08 01:40:25,826 - INFO - 类型: geosite
+2026-12-08 23:22:16,011 - INFO - category-media@!cn 规则整理完成:
+2026-12-08 23:22:16,011 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 9
 剩余规则总数: 614
 规则分析:
@@ -9,8 +9,8 @@ domain 被过滤掉的条目数量: 9
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:26,121 - INFO - filter-fakeip 规则整理完成:
-2026-12-08 01:40:26,121 - INFO - 类型: geosite
+2026-12-08 23:22:16,528 - INFO - filter-fakeip 规则整理完成:
+2026-12-08 23:22:16,528 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 557
 规则分析:
@@ -20,8 +20,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:26,425 - INFO - category-game 规则整理完成:
-2026-12-08 01:40:26,425 - INFO - 类型: geosite
+2026-12-08 23:22:16,886 - INFO - category-game 规则整理完成:
+2026-12-08 23:22:16,886 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 550
 规则分析:
@@ -31,7 +31,7 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:26,426 - INFO - 类型: geoip
+2026-12-08 23:22:16,886 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 58
 规则分析:
@@ -41,8 +41,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:26,567 - INFO - category-media@cn 规则整理完成:
-2026-12-08 01:40:26,567 - INFO - 类型: geosite
+2026-12-08 23:22:17,090 - INFO - category-media@cn 规则整理完成:
+2026-12-08 23:22:17,090 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 464
 规则分析:
@@ -52,38 +52,38 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:28,094 - ERROR - 下载 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tencent@cn.srs 时出错: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tencent@cn.srs
-2026-12-08 01:40:28,095 - ERROR - 下载 .srs 文件失败: https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tencent@cn.srs
-2026-12-08 01:40:32,676 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-direct@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-direct@amos.json
-2026-12-08 01:40:32,687 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:32,693 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:33,343 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json
-2026-12-08 01:40:33,915 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:33,917 - INFO - category-direct 规则整理完成:
-2026-12-08 01:40:33,917 - INFO - 类型: geosite
+2026-12-08 23:22:23,116 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-direct@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-direct@amos.json
+2026-12-08 23:22:24,557 - ERROR - 下载 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tencent@cn.srs 时出错: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tencent@cn.srs
+2026-12-08 23:22:24,558 - ERROR - 下载 .srs 文件失败: https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-tencent@cn.srs
+2026-12-08 23:22:24,577 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:24,577 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:26,158 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json
+2026-12-08 23:22:26,160 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:26,162 - INFO - category-direct 规则整理完成:
+2026-12-08 23:22:26,162 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 206
-剩余规则总数: 112464
+剩余规则总数: 111787
 规则分析:
   domain 条目数: 433
-  domain_suffix 条目数: 112022
+  domain_suffix 条目数: 111345
   ip_cidr 条目数: 0
   process_name 条目数: 0
   domain_regex 条目数: 9
 --------------------------------------------------
-2026-12-08 01:40:33,917 - INFO - 类型: geoip
+2026-12-08 23:22:26,162 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 6141
+剩余规则总数: 6142
 规则分析:
   domain 条目数: 0
   domain_suffix 条目数: 0
-  ip_cidr 条目数: 6141
+  ip_cidr 条目数: 6142
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:34,205 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/communicationApp-filter.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/communicationApp-filter.json
-2026-12-08 01:40:34,206 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:34,206 - INFO - filter-communicationApp@amos 规则整理完成:
-2026-12-08 01:40:34,206 - INFO - 类型: process
+2026-12-08 23:22:26,569 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/communicationApp-filter.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/communicationApp-filter.json
+2026-12-08 23:22:26,570 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:26,570 - INFO - filter-communicationApp@amos 规则整理完成:
+2026-12-08 23:22:26,570 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 0
 规则分析:
@@ -93,10 +93,10 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:34,540 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json
-2026-12-08 01:40:34,809 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:34,811 - INFO - category-vpn@!cn 规则整理完成:
-2026-12-08 01:40:34,811 - INFO - 类型: geosite
+2026-12-08 23:22:26,955 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json
+2026-12-08 23:22:27,098 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:27,100 - INFO - category-vpn@!cn 规则整理完成:
+2026-12-08 23:22:27,100 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 283
 规则分析:
@@ -106,8 +106,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 1
 --------------------------------------------------
-2026-12-08 01:40:36,502 - INFO - category-nsfw 规则整理完成:
-2026-12-08 01:40:36,502 - INFO - 类型: geosite
+2026-12-08 23:22:29,127 - INFO - category-nsfw 规则整理完成:
+2026-12-08 23:22:29,127 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 2
 剩余规则总数: 6659
 规则分析:
@@ -117,8 +117,8 @@ domain 被过滤掉的条目数量: 2
   process_name 条目数: 0
   domain_regex 条目数: 140
 --------------------------------------------------
-2026-12-08 01:40:36,646 - INFO - notion 规则整理完成:
-2026-12-08 01:40:36,646 - INFO - 类型: geosite
+2026-12-08 23:22:29,448 - INFO - notion 规则整理完成:
+2026-12-08 23:22:29,448 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 6
 规则分析:
@@ -128,10 +128,10 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:36,750 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-jp@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-jp@amos.json
-2026-12-08 01:40:36,750 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:36,751 - INFO - geolocation-jp@amos 规则整理完成:
-2026-12-08 01:40:36,751 - INFO - 类型: geoip
+2026-12-08 23:22:29,539 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-jp@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-jp@amos.json
+2026-12-08 23:22:29,540 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:29,541 - INFO - geolocation-jp@amos 规则整理完成:
+2026-12-08 23:22:29,541 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 0
 规则分析:
@@ -141,10 +141,10 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:40,366 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-blocklist@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-blocklist@amos.json
-2026-12-08 01:40:40,420 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:44,109 - INFO - blocker-trash 规则整理完成:
-2026-12-08 01:40:44,109 - INFO - 类型: geosite
+2026-12-08 23:22:34,619 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-blocklist@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-blocklist@amos.json
+2026-12-08 23:22:34,700 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:38,386 - INFO - blocker-trash 规则整理完成:
+2026-12-08 23:22:38,386 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 67031
 剩余规则总数: 244347
 规则分析:
@@ -154,10 +154,10 @@ domain 被过滤掉的条目数量: 67031
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:44,199 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/directApp-filter.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/directApp-filter.json
-2026-12-08 01:40:44,200 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:44,200 - INFO - filter-directApp@amos 规则整理完成:
-2026-12-08 01:40:44,200 - INFO - 类型: process
+2026-12-08 23:22:38,679 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/directApp-filter.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/directApp-filter.json
+2026-12-08 23:22:38,680 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:38,680 - INFO - filter-directApp@amos 规则整理完成:
+2026-12-08 23:22:38,680 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 0
 规则分析:
@@ -167,10 +167,10 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:44,410 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json
-2026-12-08 01:40:45,014 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:45,027 - INFO - category-vpn 规则整理完成:
-2026-12-08 01:40:45,027 - INFO - 类型: geosite
+2026-12-08 23:22:39,228 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-vpn@amos.json
+2026-12-08 23:22:39,584 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:39,621 - INFO - category-vpn 规则整理完成:
+2026-12-08 23:22:39,621 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 363
 剩余规则总数: 3231
 规则分析:
@@ -180,13 +180,13 @@ domain 被过滤掉的条目数量: 363
   process_name 条目数: 0
   domain_regex 条目数: 3
 --------------------------------------------------
-2026-12-08 01:40:45,223 - ERROR - 解析 https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/GoogleDrive.yaml 时出错：404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/GoogleDrive.yaml
-2026-12-08 01:40:45,224 - ERROR - 解析链接 https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/GoogleDrive.yaml 出现错误: 'pattern'
-2026-12-08 01:40:46,119 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-download@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-download@amos.json
-2026-12-08 01:40:46,119 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:46,119 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:46,120 - INFO - category-download@!cn 规则整理完成:
-2026-12-08 01:40:46,120 - INFO - 类型: geosite
+2026-12-08 23:22:39,734 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-download@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geosite-download@amos.json
+2026-12-08 23:22:40,658 - ERROR - 解析 https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/GoogleDrive.yaml 时出错：404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/GoogleDrive.yaml
+2026-12-08 23:22:40,660 - ERROR - 解析链接 https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/GoogleDrive.yaml 出现错误: 'pattern'
+2026-12-08 23:22:41,315 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:41,315 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:41,316 - INFO - category-download@!cn 规则整理完成:
+2026-12-08 23:22:41,316 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 3
 剩余规则总数: 155
 规则分析:
@@ -196,10 +196,10 @@ domain 被过滤掉的条目数量: 3
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:46,227 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/offlineApp-filter.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/offlineApp-filter.json
-2026-12-08 01:40:46,227 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:46,228 - INFO - blocker-rejectApp@amos 规则整理完成:
-2026-12-08 01:40:46,228 - INFO - 类型: process
+2026-12-08 23:22:41,416 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/offlineApp-filter.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/offlineApp-filter.json
+2026-12-08 23:22:41,417 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:41,418 - INFO - blocker-rejectApp@amos 规则整理完成:
+2026-12-08 23:22:41,418 - INFO - 类型: process
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 0
 规则分析:
@@ -209,8 +209,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:46,624 - INFO - category-game@cn 规则整理完成:
-2026-12-08 01:40:46,624 - INFO - 类型: geosite
+2026-12-08 23:22:42,152 - INFO - category-game@cn 规则整理完成:
+2026-12-08 23:22:42,152 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 6
 剩余规则总数: 391
 规则分析:
@@ -220,10 +220,10 @@ domain 被过滤掉的条目数量: 6
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:47,093 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json
-2026-12-08 01:40:47,354 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
-2026-12-08 01:40:47,356 - INFO - geolocation-!cn 规则整理完成:
-2026-12-08 01:40:47,356 - INFO - 类型: geosite
+2026-12-08 23:22:42,752 - ERROR - 下载 JSON 文件失败: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json, 错误: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/vstar37/sing-box-ruleset/refs/heads/main/self-host/geoip-direct@amos.json
+2026-12-08 23:22:43,115 - ERROR - 解析 JSON 数据时出错: 'NoneType' object has no attribute 'get'
+2026-12-08 23:22:43,118 - INFO - geolocation-!cn 规则整理完成:
+2026-12-08 23:22:43,118 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 137
 剩余规则总数: 23889
 规则分析:
@@ -233,18 +233,18 @@ domain 被过滤掉的条目数量: 137
   process_name 条目数: 0
   domain_regex 条目数: 151
 --------------------------------------------------
-2026-12-08 01:40:47,356 - INFO - 类型: geoip
+2026-12-08 23:22:43,118 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
-剩余规则总数: 6113
+剩余规则总数: 6114
 规则分析:
   domain 条目数: 0
   domain_suffix 条目数: 0
-  ip_cidr 条目数: 6113
+  ip_cidr 条目数: 6114
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:47,494 - INFO - category-media 规则整理完成:
-2026-12-08 01:40:47,494 - INFO - 类型: geosite
+2026-12-08 23:22:43,179 - INFO - category-media 规则整理完成:
+2026-12-08 23:22:43,179 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 1598
 规则分析:
@@ -254,8 +254,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:48,805 - INFO - category-communication@!cn 规则整理完成:
-2026-12-08 01:40:48,805 - INFO - 类型: geosite
+2026-12-08 23:22:45,132 - INFO - category-communication@!cn 规则整理完成:
+2026-12-08 23:22:45,132 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 104
 规则分析:
@@ -265,7 +265,7 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:48,805 - INFO - 类型: geoip
+2026-12-08 23:22:45,132 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 12
 规则分析:
@@ -275,8 +275,8 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:50,079 - INFO - category-video@!cn 规则整理完成:
-2026-12-08 01:40:50,079 - INFO - 类型: geosite
+2026-12-08 23:22:46,837 - INFO - category-video@!cn 规则整理完成:
+2026-12-08 23:22:46,837 - INFO - 类型: geosite
 domain 被过滤掉的条目数量: 3
 剩余规则总数: 586
 规则分析:
@@ -286,7 +286,7 @@ domain 被过滤掉的条目数量: 3
   process_name 条目数: 0
   domain_regex 条目数: 5
 --------------------------------------------------
-2026-12-08 01:40:50,079 - INFO - 类型: geoip
+2026-12-08 23:22:46,837 - INFO - 类型: geoip
 domain 被过滤掉的条目数量: 0
 剩余规则总数: 122
 规则分析:
@@ -296,24 +296,24 @@ domain 被过滤掉的条目数量: 0
   process_name 条目数: 0
   domain_regex 条目数: 0
 --------------------------------------------------
-2026-12-08 01:40:50,079 - INFO - 处理类别：geosite-category-game
-2026-12-08 01:40:50,085 - INFO - 处理类别：geosite-category-vpn
-2026-12-08 01:40:50,109 - INFO - 处理类别：geosite-category-media
-2026-12-08 01:40:50,130 - INFO - 处理类别：geosite-category-communication
-2026-12-08 01:40:50,130 - INFO - 跳过处理 geosite-category-communication，因为没有全体文件
-2026-12-08 01:40:50,130 - INFO - 处理类别：geosite-category-direct
-2026-12-08 01:40:50,137 - INFO - 跳过处理 geosite-category-direct，因为没有 @cn 或 @!cn 文件
-2026-12-08 01:40:50,139 - INFO - 处理类别：geosite-category-nsfw
-2026-12-08 01:40:50,139 - INFO - 跳过处理 geosite-category-nsfw，因为没有 @cn 或 @!cn 文件
-2026-12-08 01:40:50,139 - INFO - 处理类别：geoip-category-communication
-2026-12-08 01:40:50,139 - INFO - 跳过处理 geoip-category-communication，因为没有全体文件
-2026-12-08 01:40:50,139 - INFO - 处理类别：geosite-category-video
-2026-12-08 01:40:50,139 - INFO - 跳过处理 geosite-category-video，因为没有全体文件
-2026-12-08 01:40:50,139 - INFO - 处理类别：geoip-category-direct
-2026-12-08 01:40:50,140 - INFO - 跳过处理 geoip-category-direct，因为没有 @cn 或 @!cn 文件
-2026-12-08 01:40:50,140 - INFO - 处理类别：geoip-category-video
-2026-12-08 01:40:50,140 - INFO - 跳过处理 geoip-category-video，因为没有全体文件
-2026-12-08 01:40:50,140 - INFO - 处理类别：geoip-category-game
-2026-12-08 01:40:50,140 - INFO - 跳过处理 geoip-category-game，因为没有 @cn 或 @!cn 文件
-2026-12-08 01:40:50,140 - INFO - 处理类别：geosite-category-download
-2026-12-08 01:40:50,140 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
+2026-12-08 23:22:46,838 - INFO - 处理类别：geosite-category-game
+2026-12-08 23:22:46,845 - INFO - 处理类别：geosite-category-vpn
+2026-12-08 23:22:46,875 - INFO - 处理类别：geosite-category-media
+2026-12-08 23:22:46,904 - INFO - 处理类别：geosite-category-communication
+2026-12-08 23:22:46,904 - INFO - 跳过处理 geosite-category-communication，因为没有全体文件
+2026-12-08 23:22:46,904 - INFO - 处理类别：geosite-category-direct
+2026-12-08 23:22:46,911 - INFO - 跳过处理 geosite-category-direct，因为没有 @cn 或 @!cn 文件
+2026-12-08 23:22:46,913 - INFO - 处理类别：geosite-category-nsfw
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geosite-category-nsfw，因为没有 @cn 或 @!cn 文件
+2026-12-08 23:22:46,914 - INFO - 处理类别：geoip-category-communication
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geoip-category-communication，因为没有全体文件
+2026-12-08 23:22:46,914 - INFO - 处理类别：geosite-category-video
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geosite-category-video，因为没有全体文件
+2026-12-08 23:22:46,914 - INFO - 处理类别：geoip-category-direct
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geoip-category-direct，因为没有 @cn 或 @!cn 文件
+2026-12-08 23:22:46,914 - INFO - 处理类别：geoip-category-video
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geoip-category-video，因为没有全体文件
+2026-12-08 23:22:46,914 - INFO - 处理类别：geoip-category-game
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geoip-category-game，因为没有 @cn 或 @!cn 文件
+2026-12-08 23:22:46,914 - INFO - 处理类别：geosite-category-download
+2026-12-08 23:22:46,914 - INFO - 跳过处理 geosite-category-download，因为没有全体文件
